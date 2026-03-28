@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>طريقة إنشاء حساب | NO BRAK</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f1f5f9;
+            font-family: system-ui, -apple-system, 'Segoe UI', 'Tahoma', 'Roboto', 'Noto Sans Arabic', sans-serif;
+            line-height: 1.55;
+            color: #0f172a;
+            padding: 1.5rem 1rem;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 32px;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: all 0.2s ease;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            padding: 1.8rem 1.5rem;
+            text-align: center;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .header h1 span {
+            background: #facc15;
+            color: #0f172a;
+            font-size: 0.9rem;
+            padding: 0.2rem 0.7rem;
+            border-radius: 60px;
+            font-weight: 600;
+        }
+
+        .header p {
+            font-size: 0.9rem;
+            opacity: 0.85;
+        }
+
+        .content {
+            padding: 1.8rem 1.5rem 2rem;
+        }
+
+        .step-card {
+            background: #f8fafc;
+            border-radius: 24px;
+            padding: 1.2rem 1.2rem;
+            margin-bottom: 1.8rem;
+            border: 1px solid #e2e8f0;
+            transition: all 0.2s;
+        }
+
+        .step-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            flex-wrap: wrap;
+            border-right: 4px solid #f97316;
+            padding-right: 12px;
+        }
+
+        .step-number {
+            background: #f97316;
+            color: white;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 0.2rem 0.8rem;
+            border-radius: 40px;
+            display: inline-block;
+            width: auto;
+        }
+
+        .step-text {
+            font-size: 1rem;
+            margin-top: 0.5rem;
+            color: #1e293b;
+        }
+
+        .step-text p {
+            margin-bottom: 0.8rem;
+        }
+
+        .sub-list {
+            margin: 0.75rem 0 0.5rem 1rem;
+            padding-right: 1.2rem;
+            list-style-type: none;
+        }
+
+        .sub-list li {
+            margin-bottom: 0.6rem;
+            position: relative;
+            padding-right: 1.2rem;
+        }
+
+        .sub-list li::before {
+            content: "•";
+            color: #f97316;
+            font-weight: bold;
+            font-size: 1.2rem;
+            position: absolute;
+            right: -0.2rem;
+            top: -0.1rem;
+        }
+
+        .option-badge {
+            background: #eef2ff;
+            border-radius: 20px;
+            padding: 0.2rem 0.7rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: #1e40af;
+            display: inline-block;
+            margin-left: 8px;
+        }
+
+        .note-box {
+            background: #fffbeb;
+            border-right: 4px solid #eab308;
+            padding: 1rem 1.2rem;
+            margin: 1.2rem 0;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: #854d0e;
+        }
+
+        .important-note {
+            background: #fef2f2;
+            border-right: 4px solid #dc2626;
+            padding: 1rem 1.2rem;
+            margin: 1.5rem 0;
+            border-radius: 20px;
+            color: #991b1b;
+        }
+
+        .telegram-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: #1f8a4c;
+            background: linear-gradient(95deg, #2c7da0 0%, #0b5e7e 100%);
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 0.9rem 1rem;
+            border-radius: 60px;
+            transition: all 0.25s;
+            margin: 2rem 0 1rem;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+            border: none;
+        }
+
+        .telegram-btn:hover {
+            transform: translateY(-2px);
+            background: linear-gradient(95deg, #236b8e 0%, #094c66 100%);
+            box-shadow: 0 12px 20px -10px rgba(0, 0, 0, 0.2);
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 0.8rem;
+            padding: 1rem 1.5rem 1.5rem;
+            border-top: 1px solid #e2e8f0;
+            color: #475569;
+            background: #fefefe;
+        }
+
+        hr {
+            margin: 1rem 0;
+            border: 0;
+            height: 1px;
+            background: #e2e8f0;
+        }
+
+        .inline-code {
+            background: #e2e8f0;
+            padding: 0.1rem 0.4rem;
+            border-radius: 12px;
+            font-family: monospace;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 560px) {
+            body {
+                padding: 1rem 0.8rem;
+            }
+            .content {
+                padding: 1.2rem;
+            }
+            .step-title {
+                font-size: 1.15rem;
+            }
+            .header h1 {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>
+            📋 إنشاء حساب Google / YouTube 
+            <span>خطوة بخطوة</span>
+        </h1>
+        <p>NO BRAK</p>
+    </div>
+
+    <div class="content">
+        <!-- بداية النص الكامل حسب الطريقة المطلوبة: كل سطر محفوظ دون نقصان -->
+        
+        <!-- التعليمات العامة لنظام iOS و Android -->
+        <div class="step-card">
+            <div class="step-title">
+                <span class="step-number">🔹 تمهيد</span>
+                <span>إعدادات أساسية</span>
+            </div>
+            <div class="step-text">
+                <p><strong>📱 التعليمات (لنظام iOS، أما لنظام Android، فاستبدل Safari بالمتصفح الافتراضي المُثبّت على هاتفك):</strong></p>
+                <p>1. استخدم بيانات الهاتف المحمول، ثم تأكد من أن عنوان IP الخاص بك نظيف. يُنصح باستخدام scamalytics.com إذا كانت درجة عنوان IP الخاص بك أقل من 10.</p>
+            </div>
+        </div>
+
+        <!-- الخيار أ + ب (كامل) -->
+        <div class="step-card">
+            <div class="step-title">
+                <span class="step-number">2</span>
+                <span>اختر أحد الخيارات التالية للمتابعة</span>
+            </div>
+            <div class="step-text">
+                <p><span class="option-badge">الخيار أ (عبر التطبيق)</span> في متصفح هاتفك المُدمج (Safari على نظام iOS، وGoogle Chrome على معظم أجهزة Android)، امسح جميع البيانات المحفوظة وملفات تعريف الارتباط، إلخ. ثم، في تطبيق YouTube أو أي تطبيق Google آخر، احذف جميع حسابات Google من الجهاز.</p>
+                <p style="margin-top: 10px;"><span class="option-badge">الخيار ب (عبر المتصفح فقط)</span> استخدم وضع التصفح المتخفي/الخاص في أي متصفح على هاتفك (يُفضّل Chrome).</p>
+            </div>
+        </div>
+
+        <!-- الخطوة 3أ و 3ب بالكامل مع النص الأصلي -->
+        <div class="step-card">
+            <div class="step-title">
+                <span class="step-number">3أ</span>
+                <span>عبر تطبيق YouTube</span>
+            </div>
+            <div class="step-text">
+                <p>افتح تطبيق YouTube وانتقل إلى صفحة "أنت". ثم انقر على "تسجيل الدخول"، وعندما تظهر النافذة، مرّر لأسفل وانقر على "إنشاء حساب".</p>
+            </div>
+        </div>
+
+        <div class="step-card">
+            <div class="step-title">
+                <span class="step-number">3ب</span>
+                <span>عبر البحث في Google</span>
+            </div>
+            <div class="step-text">
+                <p>ابحث في Google عن "youtube"، ثم انقر على النتيجة الأولى للانتقال إلى الموقع. إذا كنت تستخدم</p>
+                <!-- تم الحفاظ على النص كما ورد دون تعديل: السطر التالي مباشرة -->
+                <p><strong>الخطوة 4 من يوتيوب إلى عملية إنشاء حساب جوجل:</strong></p>
+                <ul class="sub-list">
+                    <li><span class="option-badge">الخيار أ</span> في تطبيق يوتيوب، انقر على "إضافة حساب" لفتح نافذة صغيرة لإضافة حساب.</li>
+                    <li><span class="option-badge">الخيار ب</span> انقر على "أنت" ثم سجّل الدخول، ثم أنشئ حسابًا من خلال تلك القائمة.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- الخطوة 5 بالكامل مع جميع التفاصيل الدقيقة (بدون اختصار) -->
+        <div class="step-card">
+            <div class="step-title">
+                <span class="step-number">5</span>
+                <span>إنشاء حساب جديد – التفاصيل الكاملة</span>
+            </div>
+            <div class="step-text">
+                <p>انقر على "إنشاء حساب جديد" في الأسفل.</p>
+                <ul class="sub-list">
+                    <li><strong>الاسم:</strong> لا تستخدم أي أسماء شائعة. أسماء مثل "ديفيد" أو "سارة" في خانة الاسم الأول أو الأخير لن تُقبل. بدلاً من ذلك، اختر اسمًا باستخدام الأحرف فقط. من المرجح أن جوجل تستخدم الذكاء الاصطناعي أو قائمة كبيرة للتحقق من الأسماء. على سبيل المثال، "إيزانكل بينليك" اسم مناسب. تأكد من كتابة الأحرف الأولى بحرف كبير إذا كنت تستخدم عنوان IP أمريكي.</li>
+                    <li><strong>تاريخ الميلاد:</strong> استخدم سنة بين 2001 و2003، مع اختيار شهر ويوم عشوائيين.</li>
+                    <li><strong>كلمة المرور:</strong> عند مطالبتك باختيار كلمة مرور، أي سلسلة نصية تلتزم بقيود كلمة المرور الخاصة بهم ستكون مناسبة.</li>
+                    <li><strong>البريد الإلكتروني:</strong> عند مطالبتك باختيار بريد إلكتروني، استخدم أحد العناوين المُنشأة مسبقًا بدلاً من إنشاء بريد إلكتروني مخصص.</li>
+                    <li><strong>إعدادات الخصوصية:</strong> اقبل جميع إعدادات خصوصية البيانات دون تغيير.</li>
+                    <li><strong>بريد أمني احتياطي:</strong> إذا لزم استخدام بريد إلكتروني أمني، فأضف بريدًا من خدمة موثوقة. يُناسب بريد Outlook أو Hotmail هذه الحالة.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- الخطوة 6 و 7 -->
+        <div class="step-card">
+            <div class="step-title">
+                <span class="step-number">6</span>
+                <span>تفعيل الجلسة</span>
+            </div>
+            <div class="step-text">
+                <p>بعد ذلك، انتقل إلى تطبيق YouTube أو جلسة المتصفح باستخدام الحساب الجديد.</p>
+            </div>
+        </div>
+
+        <div class="step-card">
+            <div class="step-title">
+                <span class="step-number">7</span>
+                <span>حفظ جلسة الحساب</span>
+            </div>
+            <div class="step-text">
+                <p>سيتم حفظ جلسة الحساب:</p>
+                <ul class="sub-list">
+                    <li><span class="option-badge">الخيار أ</span> في Safari.</li>
+                    <li><span class="option-badge">الخيار ب</span> في وضع التصفح المتخفي.</li>
+                </ul>
+                <div class="note-box" style="margin-top: 12px;">
+                    📌 ملاحظة: ستنتهي صلاحية الجلسة بمجرد إغلاق المتصفح.
+                </div>
+            </div>
+        </div>
+
+        <!-- الملاحظات النهائية الكاملة كما وردت -->
+        <div class="important-note">
+            <p style="font-weight: 700; margin-bottom: 8px;">⚠️ ملاحظات مهمة (بدون تغيير):</p>
+            <ul class="sub-list" style="margin-bottom: 0;">
+                <li>امسح الحساب الحالي قبل استخدام التعليمات مرة أخرى لإنشاء حساب آخر.</li>
+                <li>الحسابات حساسة للغاية، وقد تؤدي محاولات تسجيل الدخول من أجهزة لا يتطابق عنوان IP الخاص بها مع موقع إنشاء الحساب إلى قفل هذه الحسابات برقم الهاتف.</li>
+                <li>سجّل الخروج من حسابات YouTube على التطبيق قبل إنشاء حسابات جديدة.</li>
+            </ul>
+        </div>
+
+        <!-- تأكيد عدم حذف أي سطر: جميع الجمل السابقة تتطابق مع النص الأصلي -->
+        
+        <!-- زر التيليجرام والمصدر NO BRAK -->
+        <a href="https://t.me/NO_BRAK" target="_blank" rel="noopener noreferrer" class="telegram-btn">
+            ✈️ انضم إلى قناة NO BRAK على تيليجرام
+            <span style="font-size: 1.2rem;">➡️</span>
+        </a>
+        
+        <div class="footer">
+            <p style="font-weight: 500;">📡 NO BRAK — 2026</p>
+            <p style="font-size: 0.75rem; margin-top: 8px;"> GOOD LUCK </p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
